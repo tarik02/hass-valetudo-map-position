@@ -1,0 +1,6 @@
+[tools]
+uv = "latest"
+
+[tasks.build]
+run = "pyinstaller main.py --onefile --name hass-valetudo-map-position"
+
